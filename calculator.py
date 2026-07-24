@@ -1,0 +1,6 @@
+num1 = float(input("Введите первое число: "))
+num2 = float(input("Введите второе число: "))
+
+result_sum = num1 + num2
+
+print(f"Сложение: {num1} + {num2} = {result_sum}")
